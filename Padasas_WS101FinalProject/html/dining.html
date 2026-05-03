@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerbo Dive Resort</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+</head>
+
+<body class="bg-gradient-to-b from-sky-50 via-white to-blue-50 min-h-screen flex flex-col antialiased font-sans selection:bg-blue-200 selection:text-blue-900">
+
+    <!-- Responsive Header -->
+    <header class="bg-gray-900/95 backdrop-blur-md fixed inset-x-0 top-0 z-50 shadow-lg border-b border-white/10 transition-all">
+        <nav class="border-gray-200 px-4 lg:px-8 py-4 max-w-screen-xl mx-auto">
+            <div class="flex flex-wrap justify-between items-center mx-auto w-full">
+                
+                <a href="../index.html" class="flex items-center gap-x-3">
+                    <img src="../images/cropped_circle_image.webp" class="h-8 sm:h-10 w-auto" alt="Gerbo Dive Resort Logo" />
+                    <span class="self-center text-xl sm:text-2xl font-bold whitespace-nowrap text-white tracking-tight">Gerbo Dive Resort</span>
+                </a>
+                
+                <div class="flex items-center lg:order-2">
+                    <a href="packages.html" class="hidden sm:inline-block text-white bg-blue-600 hover:bg-blue-500 focus:ring-4 focus:ring-blue-300 font-semibold rounded-lg text-sm px-4 lg:px-5 py-2 lg:py-2.5 sm:mr-2 lg:mr-0 transition-colors focus:outline-none">Book Now &rarr;</a>
+                    <button data-collapse-toggle="mobile-menu" type="button" class="inline-flex items-center p-2 ml-1 text-sm text-gray-400 rounded-lg lg:hidden hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-600" aria-controls="mobile-menu" aria-expanded="false">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd"></path></svg>
+                    </button>
+                </div>
+
+                <div class="hidden justify-between items-center w-full lg:flex lg:w-auto lg:order-1" id="mobile-menu">
+                    <ul class="flex flex-col mt-4 font-medium lg:flex-row lg:space-x-8 lg:mt-0 bg-gray-800 lg:bg-transparent p-4 lg:p-0 rounded-lg lg:rounded-none border border-gray-700 lg:border-none">
+                        <li><a href="../index.html" class="block py-2 pr-4 pl-3 text-gray-300 hover:text-white lg:hover:text-blue-400 lg:p-0 transition-colors">Home</a></li>
+                        <li><a href="experience.html" class="block py-2 pr-4 pl-3 text-gray-300 hover:text-white lg:hover:text-blue-400 lg:p-0 transition-colors">Experience</a></li>
+                        <li><a href="packages.html" class="block py-2 pr-4 pl-3 text-gray-300 hover:text-white lg:hover:text-blue-400 lg:p-0 transition-colors">Packages</a></li>
+                        <li><a href="accomodations.html" class="block py-2 pr-4 pl-3 text-gray-300 hover:text-white lg:hover:text-blue-400 lg:p-0 transition-colors">Accommodations</a></li>
+                        <li><a href="#" class="block py-2 pr-4 pl-3 text-white border-b-2 border-white lg:border-b-2 lg:border-white lg:pb-1 lg:p-0 transition-colors">Dining</a></li>
+                        
+                        <li class="relative">
+                            <button id="infosDropdownLink" data-dropdown-toggle="infosDropdown" class="flex items-center justify-between w-full py-2 pr-4 pl-3 text-gray-300 hover:text-white lg:hover:text-blue-400 lg:p-0 lg:w-auto transition-colors">
+                                Infos
+                                <svg class="w-2.5 h-2.5 ml-2.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 1 4 4 4-4"/></svg>
+                            </button>
+                            <div id="infosDropdown" class="hidden z-50 font-normal bg-gray-800 rounded-lg shadow-xl w-44 ring-1 ring-gray-700">
+                                <ul class="py-2 text-sm text-gray-300" aria-labelledby="infosDropdownLink">
+                                    <li><a href="about.html" class="block px-4 py-2 hover:bg-gray-700 hover:text-white transition-colors rounded-t-lg">About Us</a></li>
+                                    <li><a href="contact.html" class="block px-4 py-2 hover:bg-gray-700 hover:text-white transition-colors rounded-b-lg">Contact</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        
+                        <li class="sm:hidden mt-4 pt-4 border-t border-gray-700">
+                            <a href="packages.html" class="block text-center text-white bg-blue-600 hover:bg-blue-500 font-semibold rounded-lg text-sm px-4 py-2.5 transition-colors">Book Now &rarr;</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-grow pt-16 sm:pt-20 relative z-0 pb-24">
+        
+        <div class="w-full h-[40vh] sm:h-[50vh] md:h-[65vh] min-h-[350px] relative shadow-xl">
+            <img src="../images/GERB0-DINE1.webp" alt="Gerbo Dive Resort Restaurant" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black/50 flex flex-col items-center justify-center pb-8 sm:pb-16 md:pb-24">
+                <h1 class="text-4xl sm:text-5xl md:text-7xl font-extrabold text-white tracking-tight drop-shadow-[0_4px_8px_rgba(0,0,0,0.8)] mb-2 sm:mb-4 text-center px-4">Dine With Us</h1>
+                <p class="text-base sm:text-lg text-gray-100 font-medium tracking-wide drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)] text-center px-4">A Taste of Antiqueño Heritage</p>
+            </div>
+        </div>
+
+        <div class="bg-glow-top absolute top-[40vh] sm:top-[50vh] left-1/2 -translate-x-1/2 w-full max-w-[1000px] h-[600px] pointer-events-none -z-10"></div>
+        <div class="bg-glow-bottom absolute bottom-0 right-0 w-full max-w-[600px] h-[600px] pointer-events-none -z-10"></div>
+
+        <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 -mt-12 sm:-mt-16 relative z-20 mb-16 sm:mb-20">
+            <div class="glass-card-premium rounded-[2rem] p-6 sm:p-8 md:p-12 text-center shadow-2xl border border-white">
+                <p class="text-sm sm:text-base md:text-lg leading-relaxed text-gray-700 font-medium">
+                    Our homage to the Antiqueño heritage comes with a showcase of the rich regional gastronomy that carefully blends each and every flavor from fresh local ingredients, leaving a lasting impact through generations. It's the delicate way of cooking that makes the local cuisine distinct. This fare is fused with world-class selections that transport you to Western food capitals, curated by a team of chefs who have deep-dove into every tasting note.
+                </p>
+
+                <div class="mt-6 sm:mt-8 pt-6 sm:pt-8 border-t border-gray-200/60">
+                    <p class="text-xs sm:text-sm md:text-base text-blue-700 font-semibold bg-blue-50 inline-block px-4 sm:px-6 py-3 rounded-full border border-blue-100">
+                        We happily accommodate dietary preferences, allergies, or special requests, ensuring everyone leaves nourished in body and soul.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8 sm:mb-10">
+                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-gray-900">Featured Dishes</h2>
+                <p class="text-sm sm:text-base text-gray-500 font-medium mt-2">A glimpse of our curated menu.</p>
+            </div>
+
+            <!-- Responsive Carousel height logic -->
+            <div id="dining-carousel" class="relative w-full rounded-3xl shadow-xl border-4 border-white overflow-hidden bg-white" data-carousel="slide">
+                <div class="relative h-80 sm:h-[400px] md:h-[500px] overflow-hidden">
+                    
+                    <div class="hidden duration-700 ease-in-out h-full" data-carousel-item="active">
+                        <div class="grid grid-cols-1 md:grid-cols-3 w-full h-full gap-2 p-2">
+                            <div class="relative overflow-hidden rounded-2xl h-full group">
+                                <img src="../images/DINE2-GERBO.webp" class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110" alt="Local vegetable dish">
+                            </div>
+                            <div class="hidden md:block relative overflow-hidden rounded-2xl h-full group">
+                                <img src="../images/DINE5-GERBO (2).webp" class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110" alt="Lumpia and dips">
+                            </div>
+                            <div class="hidden md:block relative overflow-hidden rounded-2xl h-full group">
+                                <img src="../images/DINE6-GERBO.webp" class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110" alt="Candlelight dinner setting">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hidden duration-700 ease-in-out h-full" data-carousel-item>
+                        <div class="grid grid-cols-1 md:grid-cols-3 w-full h-full gap-2 p-2">
+                            <div class="relative overflow-hidden rounded-2xl h-full group">
+                                <img src="../images/DINE3-GERBO.webp" class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110" alt="Fresh seafood">
+                            </div>
+                            <div class="hidden md:block relative overflow-hidden rounded-2xl h-full group">
+                                <img src="../images/DINE7-GERBO.webp" class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110" alt="Tropical drinks">
+                            </div>
+                            <div class="hidden md:block relative overflow-hidden rounded-2xl h-full group">
+                                <img src="../images/DINE4-GERBO.webp" class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-110" alt="Breakfast spread">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-2 sm:px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+                    <span class="inline-flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-black/30 group-hover:bg-black/50 group-focus:ring-4 group-focus:ring-white transition-all backdrop-blur-sm">
+                        <svg class="w-5 h-5 sm:w-6 sm:h-6 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 1 1 5l4 4"/>
+                        </svg>
+                        <span class="sr-only">Previous</span>
+                    </span>
+                </button>
+                <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-2 sm:px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+                    <span class="inline-flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-black/30 group-hover:bg-black/50 group-focus:ring-4 group-focus:ring-white transition-all backdrop-blur-sm">
+                        <svg class="w-5 h-5 sm:w-6 sm:h-6 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+                            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 9 4-4-4-4"/>
+                        </svg>
+                        <span class="sr-only">Next</span>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <button onclick="window.scrollTo({top: 0, behavior: 'smooth'});" class="fixed bottom-6 right-6 sm:bottom-8 sm:right-8 z-50 p-3 sm:p-4 bg-blue-600 text-white rounded-full shadow-2xl hover:bg-blue-500 hover:-translate-y-1 transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-blue-300 group">
+        <span class="sr-only">Scroll to top</span>
+        <svg class="w-5 h-5 sm:w-6 sm:h-6 transition-transform group-hover:-translate-y-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <footer class="bg-gray-900 border-t border-gray-800 mt-auto">
+        <div class="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
+            <div class="md:flex md:justify-between">
+                
+                <div class="mb-6 md:mb-0">
+                    <a href="../index.html" class="flex items-center">
+                        <img src="../images/cropped_circle_image.webp" class="h-8 me-3" alt="Gerbo Dive Resort Logo" />
+                        <span class="text-white self-center text-xl sm:text-2xl font-bold whitespace-nowrap">Gerbo Dive Resort</span>
+                    </a>
+                    <div class="mt-6 text-sm text-gray-400 font-medium space-y-2">
+                        <p class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            0997743374
+                        </p>
+                        <p class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            gerbodiveresortbyideas@gmail.com
+                        </p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-3 mt-8 md:mt-0">
+                    <div>
+                        <h2 class="mb-6 text-sm font-bold text-white uppercase tracking-wider">Quick Links</h2>
+                        <ul class="text-gray-400 font-medium space-y-4">
+                            <li><a href="experience.html" class="hover:text-cyan-400 transition-colors">Experience</a></li>
+                            <li><a href="packages.html" class="hover:text-cyan-400 transition-colors">Packages</a></li>
+                            <li><a href="accomodations.html" class="hover:text-cyan-400 transition-colors">Accommodations</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2 class="mb-6 text-sm font-bold text-white uppercase tracking-wider">About</h2>
+                        <ul class="text-gray-400 font-medium space-y-4">
+                            <li><a href="about.html" class="hover:text-cyan-400 transition-colors">Our Story</a></li>
+                            <li><a href="contact.html" class="hover:text-cyan-400 transition-colors">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-6 border-gray-800 sm:mx-auto lg:my-8" />
+            
+            <div class="sm:flex sm:items-center sm:justify-between flex-col sm:flex-row gap-4">
+                <span class="text-sm text-gray-500 sm:text-center text-center">© 2026 Gerbo Dive Resort™. All Rights Reserved.</span>
+                <div class="flex justify-center space-x-5">
+                    <a href="https://www.facebook.com/GerboDiveResort" target="_blank" class="text-gray-500 hover:text-blue-500 transition-colors">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M13.135 6H15V3h-1.865a4.147 4.147 0 0 0-4.142 4.142V9H7v3h2v9.938h3V12h2.021l.592-3H12V6.591A.6.6 0 0 1 12.592 6h.543Z" clip-rule="evenodd"/></svg>
+                        <span class="sr-only">Facebook page</span>
+                    </a>
+                    <a href="https://www.instagram.com/gerbodive.resort?utm_medium=copy_link" target="_blank" class="text-gray-500 hover:text-pink-500 transition-colors">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" clip-rule="evenodd" /></svg>
+                        <span class="sr-only">Instagram page</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+</body>
+</html>

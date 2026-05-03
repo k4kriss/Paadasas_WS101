@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerbo Dive Resort</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="bg-gradient-to-b from-sky-50 to-white min-h-screen flex flex-col selection:bg-blue-200 selection:text-blue-900 antialiased font-sans">
+    
+    <!-- Responsive Header -->
+    <header class="bg-gray-900/95 backdrop-blur-md fixed inset-x-0 top-0 z-50 shadow-lg border-b border-white/10 transition-all">
+        <nav class="border-gray-200 px-4 lg:px-8 py-4 max-w-screen-xl mx-auto">
+            <div class="flex flex-wrap justify-between items-center mx-auto w-full">
+                
+                <a href="../index.html" class="flex items-center gap-x-3">
+                    <img src="../images/cropped_circle_image.webp" class="h-8 sm:h-10 w-auto" alt="Gerbo Dive Resort Logo" />
+                    <span class="self-center text-xl sm:text-2xl font-bold whitespace-nowrap text-white tracking-tight">Gerbo Dive Resort</span>
+                </a>
+                
+                <div class="flex items-center lg:order-2">
+                    <a href="packages.html" class="hidden sm:inline-block text-white bg-blue-600 hover:bg-blue-500 focus:ring-4 focus:ring-blue-300 font-semibold rounded-lg text-sm px-4 lg:px-5 py-2 lg:py-2.5 sm:mr-2 lg:mr-0 transition-colors focus:outline-none">Book Now &rarr;</a>
+                    <button data-collapse-toggle="mobile-menu" type="button" class="inline-flex items-center p-2 ml-1 text-sm text-gray-400 rounded-lg lg:hidden hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-600" aria-controls="mobile-menu" aria-expanded="false">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd"></path></svg>
+                    </button>
+                </div>
+
+                <div class="hidden justify-between items-center w-full lg:flex lg:w-auto lg:order-1" id="mobile-menu">
+                    <ul class="flex flex-col mt-4 font-medium lg:flex-row lg:space-x-8 lg:mt-0 bg-gray-800 lg:bg-transparent p-4 lg:p-0 rounded-lg lg:rounded-none border border-gray-700 lg:border-none">
+                        <li><a href="../index.html" class="block py-2 pr-4 pl-3 text-gray-300 hover:text-white lg:hover:text-blue-400 lg:p-0 transition-colors">Home</a></li>
+                        <li><a href="#" class="block py-2 pr-4 pl-3 text-white border-b-2 border-white lg:border-b-2 lg:border-white lg:pb-1 lg:p-0 transition-colors">Experience</a></li>
+                        <li><a href="packages.html" class="block py-2 pr-4 pl-3 text-gray-300 hover:text-white lg:hover:text-blue-400 lg:p-0 transition-colors">Packages</a></li>
+                        <li><a href="accomodations.html" class="block py-2 pr-4 pl-3 text-gray-300 hover:text-white lg:hover:text-blue-400 lg:p-0 transition-colors">Accommodations</a></li>
+                        <li><a href="dining.html" class="block py-2 pr-4 pl-3 text-gray-300 hover:text-white lg:hover:text-blue-400 lg:p-0 transition-colors">Dining</a></li>
+                        
+                        <li class="relative">
+                            <button id="infosDropdownLink" data-dropdown-toggle="infosDropdown" class="flex items-center justify-between w-full py-2 pr-4 pl-3 text-gray-300 hover:text-white lg:hover:text-blue-400 lg:p-0 lg:w-auto transition-colors">
+                                Infos
+                                <svg class="w-2.5 h-2.5 ml-2.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 10 6"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 1 4 4 4-4"/></svg>
+                            </button>
+                            <div id="infosDropdown" class="hidden z-50 font-normal bg-gray-800 rounded-lg shadow-xl w-44 ring-1 ring-gray-700">
+                                <ul class="py-2 text-sm text-gray-300" aria-labelledby="infosDropdownLink">
+                                    <li><a href="about.html" class="block px-4 py-2 hover:bg-gray-700 hover:text-white transition-colors rounded-t-lg">About Us</a></li>
+                                    <li><a href="contact.html" class="block px-4 py-2 hover:bg-gray-700 hover:text-white transition-colors rounded-b-lg">Contact</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        
+                        <li class="sm:hidden mt-4 pt-4 border-t border-gray-700">
+                            <a href="packages.html" class="block text-center text-white bg-blue-600 hover:bg-blue-500 font-semibold rounded-lg text-sm px-4 py-2.5 transition-colors">Book Now &rarr;</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-grow pt-28 pb-16 sm:pt-40 sm:pb-24 relative z-0">
+        
+        <div class="bg-glow-top absolute top-0 left-0 w-full h-[600px] pointer-events-none -z-10"></div>
+
+        <div class="px-4 mx-auto max-w-screen-xl lg:px-6 relative z-10">
+      
+            <div class="grid gap-10 lg:gap-12 lg:grid-cols-2 lg:items-center">
+                <div class="text-center sm:text-left">
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-gray-900 mb-6 sm:mb-8">
+                        Discover <span class="text-blue-600">Nato's Marine Sanctuaries</span>
+                    </h2>
+                    <p class="mb-6 sm:mb-8 mt-4 sm:mt-6 text-base sm:text-lg font-medium leading-relaxed text-gray-600">
+                        Immerse yourself in the crystal-clear waters of the Visayan Sea. Gerbo Dive Resort offers exclusive access to vibrant coral gardens, dramatic drop-offs, and diverse ecosystems just minutes from the shoreline.
+                    </p>
+          
+                    <ul class="space-y-4 sm:space-y-5 text-sm sm:text-base leading-6 text-gray-600 font-medium text-left">
+                        <li class="flex items-start space-x-3">
+                            <svg class="flex-shrink-0 w-5 h-5 sm:w-6 sm:h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <span class="leading-relaxed"><strong class="font-bold text-gray-900">Guided Reef Tours:</strong> Explore Antique's hidden gems with local dive masters who know every crevice of the reef.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <svg class="flex-shrink-0 w-5 h-5 sm:w-6 sm:h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <span class="leading-relaxed"><strong class="font-bold text-gray-900">Pristine Visibility:</strong> High-definition underwater clarity, perfect for both casual sightseeing and professional photography.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <svg class="flex-shrink-0 w-5 h-5 sm:w-6 sm:h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <span class="leading-relaxed"><strong class="font-bold text-gray-900">Rich Biodiversity:</strong> Swim alongside sea turtles, vibrant tropical fish, and rare nudibranchs native to Anini-y.</span>
+                        </li>
+                    </ul>
+                </div>
+        
+                <div id="default-carousel" class="relative w-full rounded-3xl shadow-2xl border-4 border-white overflow-hidden mt-8 lg:mt-0" data-carousel="slide">
+                    <div class="relative h-64 sm:h-[400px] md:h-[500px] overflow-hidden rounded-2xl">
+                        <div class="hidden duration-700 ease-in-out h-full" data-carousel-item>
+                            <img src="../images/LANDING-EX1.webp" class="absolute inset-0 w-full h-full object-cover" alt="Scuba divers exploring">
+                        </div>
+                        <div class="hidden duration-700 ease-in-out h-full" data-carousel-item>
+                            <img src="../images/picg1.webp" class="absolute inset-0 w-full h-full object-cover" alt="Beautiful coral reef in Anini-y">
+                        </div>
+                        <div class="hidden duration-700 ease-in-out h-full" data-carousel-item>
+                            <img src="../images/EXPERIENCE-1.webp" class="absolute inset-0 w-full h-full object-cover" alt="Sea turtle swimming">
+                        </div>
+                    </div>
+
+                    <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse">
+                        <button type="button" class="w-3 h-3 rounded-full" aria-current="true" aria-label="Slide 1" data-carousel-slide-to="0"></button>
+                        <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 2" data-carousel-slide-to="1"></button>
+                        <button type="button" class="w-3 h-3 rounded-full" aria-current="false" aria-label="Slide 3" data-carousel-slide-to="2"></button>
+                    </div>
+
+                    <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-2 sm:px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+                        <span class="inline-flex items-center justify-center w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-white/30 group-hover:bg-white/50 transition-all">
+                            <svg class="w-4 h-4 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 1 1 5l4 4"/></svg>
+                        </span>
+                    </button>
+                    <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-2 sm:px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+                        <span class="inline-flex items-center justify-center w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-white/30 group-hover:bg-white/50 transition-all">
+                            <svg class="w-4 h-4 text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 9 4-4-4-4"/></svg>
+                        </span>
+                    </button>
+                </div>
+            </div>
+
+      
+            <!-- ACTIVITIES LIST -->
+            <div id="activities" class="mt-16 sm:mt-24 pt-12 sm:pt-16 border-t border-gray-200 scroll-mt-24">
+        
+                <div class="mx-auto max-w-2xl text-center mb-10 sm:mb-12">
+                    <h3 class="mb-4 text-2xl sm:text-3xl font-extrabold tracking-tight text-gray-900">Adventures Beneath the Surface</h3>
+                    <p class="text-base sm:text-lg font-medium text-gray-600">Customize your immersive underwater getaway with our specialized diving activities.</p>
+                </div>
+
+                <div class="space-y-8 sm:space-y-10 max-w-5xl mx-auto">
+          
+                    <div class="group flex flex-col md:flex-row bg-white rounded-[2rem] sm:rounded-3xl shadow-sm border border-gray-100 overflow-hidden hover-lift cursor-pointer">
+                        <div class="w-full md:w-2/5 h-56 sm:h-64 md:h-auto overflow-hidden">
+                            <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="../images/nogas2.webp" alt="Nogas Island Trips">
+                        </div>
+                        <div class="p-6 sm:p-8 md:w-3/5 flex flex-col justify-center text-center sm:text-left">
+                            <div class="flex flex-col sm:flex-row items-center sm:justify-start gap-3 sm:gap-4 mb-4">
+                                <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-blue-50 to-blue-100 text-blue-600 shadow-sm border border-blue-100">
+                                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z" /></svg>
+                                </div>
+                                <h4 class="text-xl sm:text-2xl font-bold tracking-tight text-gray-900">Nogas Island Trips</h4>
+                            </div>
+                            <p class="text-sm sm:text-base leading-7 text-gray-600 font-medium">Take a quick boat ride from Gerbo Dive Resort to the famous Nogas Island. Experience world-class wall diving, stunning coral formations, and relax on pristine white sand beaches between dives.</p>
+                        </div>
+                    </div>
+
+                    <div class="group flex flex-col md:flex-row bg-white rounded-[2rem] sm:rounded-3xl shadow-sm border border-gray-100 overflow-hidden hover-lift cursor-pointer">
+                        <div class="w-full md:w-2/5 h-56 sm:h-64 md:h-auto overflow-hidden">
+                            <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="../images/pic3.webp" alt="Macro Photography">
+                        </div>
+                        <div class="p-6 sm:p-8 md:w-3/5 flex flex-col justify-center text-center sm:text-left">
+                            <div class="flex flex-col sm:flex-row items-center sm:justify-start gap-3 sm:gap-4 mb-4">
+                                <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-blue-50 to-blue-100 text-blue-600 shadow-sm border border-blue-100">
+                                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 0 1 5.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 0 0 2.25 2.25h15A2.25 2.25 0 0 0 21.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 0 0-1.134-.175 2.31 2.31 0 0 1-1.64-1.055l-.822-1.316a2.192 2.192 0 0 0-1.736-1.039 48.774 48.774 0 0 0-5.232 0 2.192 2.192 0 0 0-1.736 1.039l-.821 1.316Z" /><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0ZM18.75 10.5h.008v.008h-.008V10.5Z" /></svg>
+                                </div>
+                                <h4 class="text-xl sm:text-2xl font-bold tracking-tight text-gray-900">Macro Photography</h4>
+                            </div>
+                            <p class="text-sm sm:text-base leading-7 text-gray-600 font-medium">Perfect your underwater camera skills with our specialized guides. The reefs of Anini-y are famous for their tiny marine life, making it a paradise for finding rare nudibranchs, pygmy seahorses, and vibrant critters.</p>
+                        </div>
+                    </div>
+
+                    <div class="group flex flex-col md:flex-row bg-white rounded-[2rem] sm:rounded-3xl shadow-sm border border-gray-100 overflow-hidden hover-lift cursor-pointer">
+                        <div class="w-full md:w-2/5 h-56 sm:h-64 md:h-auto overflow-hidden">
+                            <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="../images/1776703701709.jpg" alt="Night Dives">
+                        </div>
+                        <div class="p-6 sm:p-8 md:w-3/5 flex flex-col justify-center text-center sm:text-left">
+                            <div class="flex flex-col sm:flex-row items-center sm:justify-start gap-3 sm:gap-4 mb-4">
+                                <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-blue-50 to-blue-100 text-blue-600 shadow-sm border border-blue-100">
+                                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" /></svg>
+                                </div>
+                                <h4 class="text-xl sm:text-2xl font-bold tracking-tight text-gray-900">Night Dives</h4>
+                            </div>
+                            <p class="text-sm sm:text-base leading-7 text-gray-600 font-medium">Watch the Nato reef completely transform after the sun goes down. Experience the thrill of nocturnal predators hunting, sleeping turtles, and bioluminescent plankton lighting up the dark waters around you.</p>
+                        </div>
+                    </div>
+
+                    <div class="group flex flex-col md:flex-row bg-white rounded-[2rem] sm:rounded-3xl shadow-sm border border-gray-100 overflow-hidden hover-lift cursor-pointer">
+                        <div class="w-full md:w-2/5 h-56 sm:h-64 md:h-auto overflow-hidden">
+                            <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="../images/m1.webp" alt="Conservation Dives">
+                        </div>
+                        <div class="p-6 sm:p-8 md:w-3/5 flex flex-col justify-center text-center sm:text-left">
+                            <div class="flex flex-col sm:flex-row items-center sm:justify-start gap-3 sm:gap-4 mb-4">
+                                <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-blue-50 to-blue-100 text-blue-600 shadow-sm border border-blue-100">
+                                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" /></svg>
+                                </div>
+                                <h4 class="text-xl sm:text-2xl font-bold tracking-tight text-gray-900">Conservation Dives</h4>
+                            </div>
+                            <p class="text-sm sm:text-base leading-7 text-gray-600 font-medium">Give back to the ocean by participating in our scheduled reef cleanup and coral monitoring dives. Learn about local marine preservation efforts in Antique while actively helping to protect the ecosystem.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+      
+        </div>
+    </main>
+
+    <button onclick="window.scrollTo({top: 0, behavior: 'smooth'});" class="fixed bottom-6 right-6 sm:bottom-8 sm:right-8 z-50 p-3 sm:p-4 bg-blue-600 text-white rounded-full shadow-2xl hover:bg-blue-500 hover:-translate-y-1 transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-blue-300 group">
+        <span class="sr-only">Scroll to top</span>
+        <svg class="w-5 h-5 sm:w-6 sm:h-6 transition-transform group-hover:-translate-y-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <footer class="bg-gray-900 border-t border-gray-800 mt-auto">
+        <div class="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
+            <div class="md:flex md:justify-between">
+                
+                <div class="mb-6 md:mb-0">
+                    <a href="../index.html" class="flex items-center">
+                        <img src="../images/cropped_circle_image.webp" class="h-8 me-3" alt="Gerbo Dive Resort Logo" />
+                        <span class="text-white self-center text-xl sm:text-2xl font-bold whitespace-nowrap">Gerbo Dive Resort</span>
+                    </a>
+                    <div class="mt-6 text-sm text-gray-400 font-medium space-y-2">
+                        <p class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            0997743374
+                        </p>
+                        <p class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-cyan-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            gerbodiveresortbyideas@gmail.com
+                        </p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-3 mt-8 md:mt-0">
+                    <div>
+                        <h2 class="mb-6 text-sm font-bold text-white uppercase tracking-wider">Quick Links</h2>
+                        <ul class="text-gray-400 font-medium space-y-4">
+                            <li><a href="experience.html" class="hover:text-cyan-400 transition-colors">Experience</a></li>
+                            <li><a href="packages.html" class="hover:text-cyan-400 transition-colors">Packages</a></li>
+                            <li><a href="accomodations.html" class="hover:text-cyan-400 transition-colors">Accommodations</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2 class="mb-6 text-sm font-bold text-white uppercase tracking-wider">About</h2>
+                        <ul class="text-gray-400 font-medium space-y-4">
+                            <li><a href="about.html" class="hover:text-cyan-400 transition-colors">Our Story</a></li>
+                            <li><a href="contact.html" class="hover:text-cyan-400 transition-colors">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="my-6 border-gray-800 sm:mx-auto lg:my-8" />
+            
+            <div class="sm:flex sm:items-center sm:justify-between flex-col sm:flex-row gap-4">
+                <span class="text-sm text-gray-500 sm:text-center text-center">© 2026 Gerbo Dive Resort™. All Rights Reserved.</span>
+                <div class="flex justify-center space-x-5">
+                    <a href="https://www.facebook.com/GerboDiveResort" target="_blank" class="text-gray-500 hover:text-blue-500 transition-colors">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M13.135 6H15V3h-1.865a4.147 4.147 0 0 0-4.142 4.142V9H7v3h2v9.938h3V12h2.021l.592-3H12V6.591A.6.6 0 0 1 12.592 6h.543Z" clip-rule="evenodd"/></svg>
+                        <span class="sr-only">Facebook page</span>
+                    </a>
+                    <a href="https://www.instagram.com/gerbodive.resort?utm_medium=copy_link" target="_blank" class="text-gray-500 hover:text-pink-500 transition-colors">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" clip-rule="evenodd" /></svg>
+                        <span class="sr-only">Instagram page</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+</body>
+</html>
